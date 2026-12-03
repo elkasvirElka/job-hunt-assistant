@@ -26,3 +26,7 @@ Then say something like "Help me find a job" or "Use the job-hunt-assistant skil
 ## Files
 
 - `SKILL.md`: the skill's instructions
+
+
+If you prefer zip file, you can download file from here:
+https://claude.ai/artifact/JSDGxgjbdtGV8hGqZksXvM
